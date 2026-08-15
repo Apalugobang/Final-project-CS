@@ -1,20 +1,380 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Gemini AI Chatbot</title>
+  <title>FinPlan AI — Solusi Perencanaan Keuangan & Customer Service Cerdas</title>
+  <meta name="description" content="Platform Perencana Keuangan Modern dengan Customer Service AI 24/7. Konsultasi budgeting, dana darurat, investasi, dan pensiun." />
+  
+  <!-- Google Fonts: Plus Jakarta Sans, Outfit, Geist -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700;800&family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
   <link rel="stylesheet" href="style.css"/>
 </head>
-<body>
-  <div class="container">
-    <h1>Gemini AI Chatbot</h1>
-    <div id="chat-box" class="chat-box"></div>
-    <form id="chat-form">
-      <input type="text" id="user-input" placeholder="Type your message..." autocomplete="off" required />
-      <button type="submit">Send</button>
-    </form>
+<body class="framer-theme">
+  
+  <!-- Background Ambient Glow & Grid -->
+  <div class="framer-grid-bg"></div>
+  <div class="ambient-glow glow-top"></div>
+  <div class="ambient-glow glow-center"></div>
+  <div class="ambient-glow glow-bottom"></div>
+
+  <!-- MAIN WEBSITE HEADER / NAVBAR -->
+  <header class="main-navbar">
+    <div class="nav-wrapper">
+      <div class="nav-brand">
+        <div class="brand-spark-badge">
+          <span class="spark-icon">💎</span>
+        </div>
+        <div class="brand-title-wrap">
+          <span class="brand-name">FinPlan<strong>.AI</strong></span>
+          <span class="brand-sub">Financial Advisory</span>
+        </div>
+      </div>
+
+      <nav class="nav-menu">
+        <a href="#services-section" class="nav-link">Layanan Keuangan</a>
+        <a href="#contact-section" class="nav-link">Kontak Resmi</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="https://github.com/Apalugobang" target="_blank" rel="noopener" class="nav-btn-gh" id="nav-gh-link">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+          <span>GitHub</span>
+        </a>
+        <a href="https://wa.me/6281564603383?text=Halo%20FinPlan,%20saya%20ingin%20konsultasi%20keuangan" target="_blank" rel="noopener" class="nav-btn-wa">
+          <span>WhatsApp CS</span>
+          <span>↗</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO SECTION WITH LUXURY OFFICE LOBBY BACKGROUND -->
+  <section class="hero-section">
+    <div class="office-lobby-backdrop">
+      <div class="office-bg-image"></div>
+      <div class="office-overlay-vignette"></div>
+    </div>
+
+    <div class="hero-content">
+      <div class="hero-tag">
+        <span class="pulse-emerald"></span>
+        <span>Customer Service AI & Konsultan Perencana Keuangan Terpercaya</span>
+      </div>
+
+      <h1 class="hero-title">
+        Bangun Fondasi Finansial Kokoh Bersama <span class="gradient-text">FinPlan AI</span>
+      </h1>
+
+      <p class="hero-description">
+        Dapatkan simulasi dan strategi keuangan cerdas 24/7. Mulai dari alokasi gaji 50/30/20, dana darurat, optimasi investasi, hingga persiapan masa pensiun dengan panduan perencana keuangan profesional.
+      </p>
+
+      <div class="hero-cta-group">
+        <button id="hero-open-chat-btn" class="btn-primary-glow">
+          <span class="btn-icon">💬</span>
+          <span>Buka Konsultasi CS AI</span>
+        </button>
+        <a href="https://wa.me/6281564603383?text=Halo%20FinPlan,%20saya%20ingin%20konsultasi%20perencanaan%20keuangan" target="_blank" class="btn-secondary-glass">
+          <span>📱 Chat WhatsApp (+62 815-6460-3383)</span>
+          <span class="arrow-up">↗</span>
+        </a>
+      </div>
+
+      <!-- Trust Badges Metrics -->
+      <div class="metrics-strip">
+        <div class="metric-item">
+          <strong class="metric-val">Rp 50 M+</strong>
+          <span class="metric-lbl">Dana Terencana</span>
+        </div>
+        <div class="metric-divider"></div>
+        <div class="metric-item">
+          <strong class="metric-val">15.000+</strong>
+          <span class="metric-lbl">Nasabah Terbantu</span>
+        </div>
+        <div class="metric-divider"></div>
+        <div class="metric-item">
+          <strong class="metric-val">4.9 / 5.0</strong>
+          <span class="metric-lbl">Tingkat Kepuasan</span>
+        </div>
+        <div class="metric-divider"></div>
+        <div class="metric-item">
+          <strong class="metric-val">24/7 Live</strong>
+          <span class="metric-lbl">Respon Instan</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3D CAROUSEL (KOMEDI PUTAR) LAYANAN KEUANGAN -->
+  <section class="services-3d-section" id="services-section">
+    <div class="section-header">
+      <span class="section-kicker">✨ Fitur Unggulan</span>
+      <h2 class="section-heading">Layanan Perencanaan Keuangan 3D</h2>
+      <p class="section-subheading">
+        Putar komedi putar 3D di bawah untuk mengeksplorasi layanan kami atau klik kartu untuk konsultasi langsung dengan AI Advisor.
+      </p>
+    </div>
+
+    <!-- 3D Carousel Stage -->
+    <div class="carousel-3d-scene">
+      <div class="carousel-3d-rotor" id="carousel-rotor">
+        
+        <!-- Service Card 1 -->
+        <div class="service-3d-card" data-index="0" data-topic="Bagaimana cara membagi gaji bulanan dengan rumus 50/30/20?">
+          <div class="card-glass-body">
+            <div class="card-icon-3d emerald-glow">📊</div>
+            <h3>Alokasi Gaji 50/30/20</h3>
+            <p>Atur porsi kebutuhan pokok (50%), gaya hidup (30%), dan tabungan investasi (20%) secara presisi.</p>
+            <button class="card-ask-btn">Tanya CS AI ➔</button>
+          </div>
+        </div>
+
+        <!-- Service Card 2 -->
+        <div class="service-3d-card" data-index="1" data-topic="Berapa ideal dana darurat untuk saya dan di mana menyimpannya?">
+          <div class="card-glass-body">
+            <div class="card-icon-3d cyan-glow">🛡️</div>
+            <h3>Perhitungan Dana Darurat</h3>
+            <p>Simulasi dana siaga 3 hingga 12 kali pengeluaran bulanan yang likuid dan aman dari krisis.</p>
+            <button class="card-ask-btn">Tanya CS AI ➔</button>
+          </div>
+        </div>
+
+        <!-- Service Card 3 -->
+        <div class="service-3d-card" data-index="2" data-topic="Saya pemula, rekomendasi investasi apa yang aman dan menguntungkan?">
+          <div class="card-glass-body">
+            <div class="card-icon-3d purple-glow">📈</div>
+            <h3>Investasi Cerdas Pemula</h3>
+            <p>Panduan portofolio Reksadana, SBN / Sukuk, Saham Bluechip, dan Emas sesuai profil risiko.</p>
+            <button class="card-ask-btn">Tanya CS AI ➔</button>
+          </div>
+        </div>
+
+        <!-- Service Card 4 -->
+        <div class="service-3d-card" data-index="3" data-topic="Bagaimana cara menghitung kebutuhan dana pensiun saya?">
+          <div class="card-glass-body">
+            <div class="card-icon-3d amber-glow">🏖️</div>
+            <h3>Perencanaan Dana Pensiun</h3>
+            <p>Hitung kebutuhan masa tua bebas finansial tanpa membebani generasi penerus (Sandwich Generation).</p>
+            <button class="card-ask-btn">Tanya CS AI ➔</button>
+          </div>
+        </div>
+
+        <!-- Service Card 5 -->
+        <div class="service-3d-card" data-index="4" data-topic="Bagaimana strategi cepat melunasi hutang dengan metode Snowball?">
+          <div class="card-glass-body">
+            <div class="card-icon-3d rose-glow">💳</div>
+            <h3>Strategi Bebas Hutang</h3>
+            <p>Metode pelunasan hutang Debt Snowball dan Debt Avalanche untuk keluar dari jeratan bunga tinggi.</p>
+            <button class="card-ask-btn">Tanya CS AI ➔</button>
+          </div>
+        </div>
+
+        <!-- Service Card 6 -->
+        <div class="service-3d-card" data-index="5" data-topic="Bagaimana memilih asuransi kesehatan dan jiwa yang tepat?">
+          <div class="card-glass-body">
+            <div class="card-icon-3d blue-glow">🩺</div>
+            <h3>Proteksi & Asuransi</h3>
+            <p>Analisa kebutuhan uang pertanggungan asuransi jiwa dan proteksi kesehatan keluarga optimal.</p>
+            <button class="card-ask-btn">Tanya CS AI ➔</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Carousel Controls -->
+    <div class="carousel-control-panel">
+      <button class="carousel-nav-btn" id="carousel-prev" aria-label="Sebelumnya">
+        <span>◀</span>
+      </button>
+      <div class="carousel-dots-indicator" id="carousel-dots">
+        <span class="dot active" data-index="0"></span>
+        <span class="dot" data-index="1"></span>
+        <span class="dot" data-index="2"></span>
+        <span class="dot" data-index="3"></span>
+        <span class="dot" data-index="4"></span>
+        <span class="dot" data-index="5"></span>
+      </div>
+      <button class="carousel-nav-btn" id="carousel-next" aria-label="Selanjutnya">
+        <span>▶</span>
+      </button>
+      <button class="carousel-auto-btn" id="carousel-auto-toggle" title="Toggle Auto Putar">
+        <span id="auto-play-icon">⏸️</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- OFFICIAL CONTACT CHANNELS SECTION -->
+  <section class="contact-section" id="contact-section">
+    <div class="contact-grid-container">
+      <div class="contact-bento-box">
+        <div class="contact-box-header">
+          <div class="contact-box-icon wa-box-icon">📱</div>
+          <div>
+            <h3>Layanan Pelanggan WhatsApp</h3>
+            <p>Hubungi Customer Service & Financial Advisor kami langsung.</p>
+          </div>
+        </div>
+        <div class="contact-box-body">
+          <div class="contact-number-strip">
+            <span class="num-label">Nomor WhatsApp Resmi:</span>
+            <strong class="num-val">+62 815-6460-3383</strong>
+          </div>
+          <a href="https://wa.me/6281564603383?text=Halo%20FinPlan,%20saya%20ingin%20konsultasi%20perencanaan%20keuangan" target="_blank" class="btn-contact-action wa-action">
+            <span>Buka Chat WhatsApp</span>
+            <span>↗</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="contact-bento-box">
+        <div class="contact-box-header">
+          <div class="contact-box-icon gh-box-icon">🐙</div>
+          <div>
+            <h3>Open Source & Repository</h3>
+            <p>Kunjungi dokumentasi proyek dan profil di GitHub.</p>
+          </div>
+        </div>
+        <div class="contact-box-body">
+          <div class="contact-number-strip">
+            <span class="num-label">Official GitHub:</span>
+            <strong class="num-val">github.com/Apalugobang</strong>
+          </div>
+          <a href="https://github.com/Apalugobang" target="_blank" class="btn-contact-action gh-action">
+            <span>Kunjungi GitHub Profil</span>
+            <span>↗</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-wrapper">
+      <div class="footer-brand">
+        <span>💎 <strong>FinPlan AI</strong> — Solusi Perencana Keuangan Masa Depan</span>
+      </div>
+      <p class="footer-copy">© 2026 FinPlan AI Advisory. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- =========================================================================
+       FLOATING CHATBOT WIDGET (POJOK KANAN BAWAH)
+       ========================================================================= -->
+
+  <!-- Floating Launcher Button with Ripple Glow -->
+  <div class="floating-chat-launcher" id="chat-launcher-btn" title="Buka Customer Service AI">
+    <div class="launcher-pulse-ring"></div>
+    <div class="launcher-inner">
+      <span class="launcher-icon-chat">💬</span>
+      <span class="launcher-icon-close">✕</span>
+      <span class="launcher-unread-badge">1</span>
+    </div>
+    <div class="launcher-tooltip">
+      <span>Konsultasi CS FinPlan AI <strong>Online</strong></span>
+    </div>
   </div>
+
+  <!-- Compact Popup Chat Window -->
+  <div class="floating-chat-widget" id="chat-widget-window">
+    
+    <!-- Widget Header -->
+    <header class="widget-header">
+      <div class="widget-header-advisor">
+        <div class="widget-advisor-avatar">
+          <span>💎</span>
+          <span class="widget-status-dot"></span>
+        </div>
+        <div class="widget-advisor-info">
+          <h4>FinPlan Advisor</h4>
+          <span class="widget-online-text">
+            <span class="live-dot-mini"></span> CS Active 24/7
+          </span>
+        </div>
+      </div>
+
+      <div class="widget-header-controls">
+        <button id="sound-toggle-btn" class="widget-ctrl-btn" title="Toggle Suara">
+          <span id="sound-icon">🔊</span>
+        </button>
+        <button id="clear-chat-btn" class="widget-ctrl-btn" title="Reset Obrolan">
+          <span>🗑️</span>
+        </button>
+        <button id="close-widget-btn" class="widget-ctrl-btn close-btn" title="Tutup Chat">
+          <span>✕</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Quick Prompts Ribbon in Widget -->
+    <div class="widget-prompts-bar">
+      <div class="widget-prompts-track" id="quick-prompts">
+        <button class="widget-prompt-pill" data-prompt="Bagaimana cara membagi gaji bulanan dengan metode 50/30/20?">
+          <span>💡</span> Bagi Gaji 50/30/20
+        </button>
+        <button class="widget-prompt-pill" data-prompt="Berapa ideal dana darurat untuk saya dan di mana menyimpannya?">
+          <span>🛡️</span> Dana Darurat
+        </button>
+        <button class="widget-prompt-pill" data-prompt="Saya pemula, rekomendasi instrumen investasi apa yang cocok?">
+          <span>📈</span> Investasi Pemula
+        </button>
+        <button class="widget-prompt-pill" data-prompt="Bagaimana strategi cepat melunasi hutang dengan metode Snowball?">
+          <span>💳</span> Bebas Hutang
+        </button>
+        <button class="widget-prompt-pill" data-prompt="Bagaimana cara menghitung target dana pensiun saya?">
+          <span>🏖️</span> Dana Pensiun
+        </button>
+      </div>
+    </div>
+
+    <!-- Messages Scroll Box -->
+    <div id="chat-box" class="widget-chat-box">
+      <div class="msg-frame bot-frame">
+        <div class="msg-author-icon">
+          <span>✨</span>
+        </div>
+        <div class="msg-body">
+          <div class="msg-bubble bot-bubble">
+            <p>👋 <strong>Halo! Selamat datang di FinPlan Advisor.</strong></p>
+            <p>Saya adalah Customer Service AI untuk perencanaan keuangan Anda. Butuh simulasi alokasi gaji, dana darurat, investasi, atau proteksi finansial?</p>
+            <div class="bot-card-cta">
+              <span class="cta-label">Butuh bantuan CS langsung?</span>
+              <a href="https://wa.me/6281564603383" target="_blank" class="cta-link-wa">
+                <span>📱 Chat WhatsApp CS (+62 815-6460-3383)</span>
+                <span>↗</span>
+              </a>
+            </div>
+          </div>
+          <span class="msg-timestamp">Baru saja</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Framer AI Prompt Input Bar in Widget -->
+    <footer class="widget-input-footer">
+      <form id="chat-form" class="widget-form">
+        <div class="widget-prompt-box">
+          <input 
+            type="text" 
+            id="user-input" 
+            placeholder="Tanyakan rencana keuangan Anda di sini..." 
+            autocomplete="off" 
+            required 
+          />
+          <button type="submit" id="send-button" class="widget-send-btn" aria-label="Kirim">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </button>
+        </div>
+      </form>
+    </footer>
+
+  </div>
+
   <script src="script.js"></script>
 </body>
 </html>
